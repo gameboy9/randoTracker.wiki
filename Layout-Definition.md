@@ -1,0 +1,55 @@
+A layout is defined by an XML file.  There are various tags and attributes available in order to try and customize the layout however you'd like.  Below is a sample file, but we'll go through each tag/attribute that's available.
+```xml
+<game name="Pokemon Crystal 2P" Font="PKMN RBYGSC" players="2" background="pokemon\Crystal Tourney v2.png" shortname="Pkmn-2">
+	<players fontSize="16" width="350" height="30" finalWidth="240" finalHeight="40" finalFont="16" speakerHeight="60">
+		<player visible="true" locX="10" locY="565" picX="409" picY="565" finalX="100" finalY="630" audioX="20" audioY="630" />
+		<player visible="true" locX="920" locY="565" picX="841" picY="565" finalX="940" finalY="630" audioX="1200" audioY="630" />
+	</players>
+	<mic fontSize="12" visible="true" locX="420" locY="640" width="360" height="25" micHeight="40" />
+	<clock visible="true" fontSize="18" locX="450" locY="560" width="270" height="40" xSize="20" specialSize="14" />
+	<pictures xSize="30" ySize="30" xNumber="4">
+		<picture>
+			<state src="pokemon\Red Dot.png" />
+			<state src="pokemon\Orange Dot.png" />
+			<state src="pokemon\Green Dot.png" />
+			<state src="pokemon\Blue Dot.png" />
+			<state src="pokemon\Purple Dot.png" />
+		</picture>
+	</pictures>
+</game>
+```
+
+### game
+Must be the root, and only one should exist in the XML.
+* `name`
+* * Name of the layout.  Displayed on the Game Label on the Tracker.
+* `Font`
+* * Name of a custom font to use rather than Arial.  They are loaded from the `fonts` subdirectory so the user doesn't need to install them if they're not already there.  If there's an error loading this font, the Tracker will default to Arial.
+* `players` __required__
+* * The number of players to build the layout for and expect definitions for later on in the XML.  2-4 players are currently supported.
+* `background` __required__
+* * Path to the image to display as the background of the layout.
+* `shortname`
+* * This attribute isn't used at this time.
+
+### players
+Must be a child of the `game` tag.  Only one should exist.
+* `fontSize` __required__
+* * Size of the font to use when displaying the player's name.
+* `width` __required__
+* * Width of the 'box' that will contain the player's name.
+* `height` __required__
+* * Height of the 'box' that will contain the player's name.
+* `finalFont` __required
+* * Size of the font to use when displaying the player's Final text.
+* `finalWidth` __required__
+* * Width of the 'box' that will contain the Final text for the player.
+* `finalHeight` __required__
+* * Height of the 'box' that will contain the Final text for the player.
+* `speakerHeight`
+* * Height of the speaker icon that will display next to the player when specified.  Defaults to 32 if not defined.
+
+### player
+Must be a child of the `players` tag.  Number of tags that exist should match the `players` attribute of the `game` tag.
+
+TODO: Finish this
