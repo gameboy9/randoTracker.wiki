@@ -67,5 +67,3 @@ Must be a child of the `game` tag.  Only one is currently allowed.  It is not re
 * * Height of the box to display the text.
 * `hAlign`
 * * How to align the text horizontally in the box.  Values are `left`, `center`, and `right`.  Defaults to `left` if not defined.
-* `vAlign`
-* * How to align the text vertically in the box.  Values are `top`, `middle`, and `bottom`.  Defaults to `middle` if not defined.
