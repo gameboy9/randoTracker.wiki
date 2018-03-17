@@ -52,4 +52,20 @@ Must be a child of the `game` tag.  Only one should exist.
 ### player
 Must be a child of the `players` tag.  Number of tags that exist should match the `players` attribute of the `game` tag.
 
-TODO: Finish this
+### freetext
+Must be a child of the `game` tag.  Only one is currently allowed.  It is not required.
+
+* `fontSize` __required__
+* * Size of the font to use when displaying the text.
+* `locX` __required__
+* * X position of the text.
+* `locY` __required__
+* * Y position of the text.
+* `width` __required__
+* * Width of the box to display the text.
+* `height` __required__
+* * Height of the box to display the text.
+* `hAlign`
+* * How to align the text horizontally in the box.  Values are `left`, `center`, and `right`.  Defaults to `left` if not defined.
+* `vAlign`
+* * How to align the text vertically in the box.  Values are `top`, `middle`, and `bottom`.  Defaults to `middle` if not defined.
