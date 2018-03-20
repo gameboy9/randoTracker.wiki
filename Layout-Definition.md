@@ -53,7 +53,7 @@ Must be a child of the `game` tag.  Only one should exist.
 Must be a child of the `players` tag.  Number of tags that exist should match the `players` attribute of the `game` tag.
 
 ### freetext
-Must be a child of the `game` tag.  Only one is currently allowed.  It is not required.
+Must be a child of the `game` tag.  Multiple are allowed.  It is not required.
 
 * `fontSize` __required__
 * * Size of the font to use when displaying the text.
@@ -67,3 +67,5 @@ Must be a child of the `game` tag.  Only one is currently allowed.  It is not re
 * * Height of the box to display the text.
 * `hAlign`
 * * How to align the text horizontally in the box.  Values are `left`, `center`, and `right`.  Defaults to `left` if not defined.
+* `name`
+* * The name of the freetext field.  Displays in the freetext dropdown in the UI so you know which one you're currently editing the text for.
