@@ -102,7 +102,7 @@ Must be a child of a `pictures` tag.  Multiple are allowed.  It is not required.
 * * Used for the freeform layout.  Vertical size of the picture.
 
 ### state
-Must be a child of a `picture` tag.  Multiple are allowed.  It is not required.
+Must be a child of a `picture` tag OR `neutralPic`.  Multiple are allowed.  It is not required.
 
 * `src`
 * * Relative path of the image to display.
@@ -152,3 +152,31 @@ Must be a child of the `game` tag.  Multiple are allowed.  It is not required.
 * * Relative path to the image to display as the background.
 * `name`
 * * Name to display in the background dropdown for selection.
+
+### neutralPics
+Must be a child of the `game` tag.  Multiple are allowed.  It is not required.
+
+* `name`
+* * If multiple layouts are supported, this should match the name of the layout to display with.
+
+### neutralPic
+Must be a child of a `neutralPics` tag.  Multiple are allowed.  It is not required.
+
+* `src`
+* * Relative path of the image to display.  If not defined, checks for child `state` tags.
+* `repeat`
+* * If defined, how many times to duplicate this neutral pic.
+* `xNumber`
+* * Defines how many cells in the grid there are horizontally.
+* `xGap`
+* * Defines the horizontal gap between cells.
+* `yGap`
+* * Defines the vertical gap between cells.
+* `xSize`
+* * Defines the horizontal size of a cell.
+* `ySize`
+* * Defines the vertical size of a cell.
+* `locX`
+* * X position of the neutral pic.
+* `locY`
+* * Y position of the neutral pic.
