@@ -69,3 +69,24 @@ Must be a child of the `game` tag.  Multiple are allowed.  It is not required.
 * * How to align the text horizontally in the box.  Values are `left`, `center`, and `right`.  Defaults to `left` if not defined.
 * `name`
 * * The name of the freetext field.  Displays in the freetext dropdown in the UI so you know which one you're currently editing the text for.
+
+### pictures
+Must be a child of the `game` tag.  Multiple are allowed.  It is not required.
+
+* `name`
+* * Used if you have multiple `pictures` elements.  They will be listed in the Sublayout dropdown.
+* `xNumber`
+* * Used for the grid layout.  Defines how many cells in the grid there are horizontally.
+* `xGap`
+* * Used for the grid layout.  Defines the horizontal gap between cells.
+* `yGap`
+* * Used for the grid layout.  Defines the vertical gap between cells.
+* `xSize`
+* * Used for the grid layout.  Defines the horizontal size of a cell.
+* `ySize`
+* * Used for the grid layout.  Defines the vertical size of a cell.
+* `layout`
+* * Defaults to `grid` if not defined.  Can be set to `freeform` to allow use of the freeform layout.
+
+### picture
+Must be a child of a `pictures` tag.  Multiple are allowed.  It is not required.
