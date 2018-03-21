@@ -146,7 +146,7 @@ Must be a child of the `game` tag.  Only one is allowed.  It is required.
 * * Height of the clock text box.
 
 ### background
-Must be a child of the `game` tag.  Only one is allowed.  It is not required.
+Must be a child of the `game` tag.  Multiple are allowed.  It is not required.
 
 * `file`
 * * Relative path to the image to display as the background.
