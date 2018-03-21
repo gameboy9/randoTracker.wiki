@@ -90,3 +90,19 @@ Must be a child of the `game` tag.  Multiple are allowed.  It is not required.
 
 ### picture
 Must be a child of a `pictures` tag.  Multiple are allowed.  It is not required.
+* `src`
+* * Relative path of the image to display.  If not defined, checks for child `state` tags.
+* `locX`
+* * Used for the freeform layout.  X position of the picture relative to the respective player/picX.
+* `locY`
+* * Used for the freeform layout.  Y position of the picture relative to the respective player/picY.
+* `xSize`
+* * Used for the freeform layout.  Horizontal size of the picture.
+* `ySize`
+* * Used for the freeform layout.  Vertical size of the picture.
+
+### state
+Must be a child of a `picture` tag.  Multiple are allowed.  It is not required.
+
+* `src`
+* * Relative path of the image to display.
