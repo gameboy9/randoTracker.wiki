@@ -100,6 +100,8 @@ Must be a child of a `pictures` tag.  Multiple are allowed.  It is not required.
 * * Used for the freeform layout.  Horizontal size of the picture.
 * `ySize`
 * * Used for the freeform layout.  Vertical size of the picture.
+* `transparentClickable`
+* * Whether or not the transparent portion of the image is clickable.
 
 ### state
 Must be a child of a `picture` tag OR `neutralPic`.  Multiple are allowed.  It is not required.
@@ -180,3 +182,5 @@ Must be a child of a `neutralPics` tag.  Multiple are allowed.  It is not requir
 * * X position of the neutral pic.
 * `locY`
 * * Y position of the neutral pic.
+* `transparentClickable`
+* * Whether or not the transparent portion of the image is clickable.
