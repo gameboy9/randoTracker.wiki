@@ -126,3 +126,21 @@ Must be a child of the `game` tag.  Only one is allowed.  It is required.
 * * Color of the commentary text.  Defaults to White if not defined.
 * `fontShadowColor`
 * * Color of the commentary text shadow.  Defaults to Black if not defined.
+
+### clock
+Must be a child of the `game` tag.  Only one is allowed.  It is required.
+
+* `fontSize`
+* * Size of the font for the clock text.  Required.
+* `fontColor`
+* * Color of the clock text.  Defaults to White if not defined.
+* `fontShadowColor`
+* * Color of the clock text shadow.  Defaults to Black if not defined.
+* `locX`
+* * X position of the clock text box.
+* `locY`
+* * Y position of the clock text box.
+* `width`
+* * Width of the clock text box.
+* `height`
+* * Height of the clock text box.
