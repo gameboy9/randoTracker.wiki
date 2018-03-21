@@ -106,3 +106,23 @@ Must be a child of a `picture` tag.  Multiple are allowed.  It is not required.
 
 * `src`
 * * Relative path of the image to display.
+
+### mic
+Must be a child of the `game` tag.  Only one is allowed.  It is required.
+
+* `visible`
+* * If set to false, the mic icon will not be displayed.  Not required.
+* `micHeight`
+* * Vertical height of the mic con.  Defaults to 32 if not defined.
+* `locX`
+* * X position of the commentary text.  Required.
+* `locY`
+* * Y position of the commentary text.  Required.
+* `width`
+* * Width of the commentary text box.  Required.
+* `height`
+* * Height of the commentary text box.  Required.
+* `fontColor`
+* * Color of the commentary text.  Defaults to White if not defined.
+* `fontShadowColor`
+* * Color of the commentary text shadow.  Defaults to Black if not defined.
