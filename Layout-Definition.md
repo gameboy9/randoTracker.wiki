@@ -113,7 +113,7 @@ Must be a child of the `game` tag.  Only one is allowed.  It is required.
 * `visible`
 * * If set to false, the mic icon will not be displayed.  Not required.
 * `micHeight`
-* * Vertical height of the mic con.  Defaults to 32 if not defined.
+* * Height & Width of the mic con.  Defaults to 32 if not defined.
 * `locX`
 * * X position of the commentary text.  Required.
 * `locY`
